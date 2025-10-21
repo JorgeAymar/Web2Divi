@@ -1,0 +1,40 @@
+{
+  "context": "et_builder",
+  "data": {
+    "30": "[et_pb_section fb_built=\"1\" _builder_version=\"4.27.4\" background_color=\"#ffffff\" custom_padding=\"50px||50px||true|\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.4\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.4\" global_colors_info=\"{}\"][et_pb_text _builder_version=\"4.27.4\" text_font=\"||||||||\" text_text_color=\"#666666\" text_font_size=\"16px\" text_line_height=\"1.8em\" text_orientation=\"left\" global_colors_info=\"{}\"]<p>GmailImágenesAcceder</p>[/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]",
+    "31": "[et_pb_section fb_built=\"1\" _builder_version=\"4.27.4\" background_color=\"#ffffff\" custom_padding=\"50px||50px||true|\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.4\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.4\" global_colors_info=\"{}\"][/et_pb_column][/et_pb_row][/et_pb_section]"
+  },
+  "presets": {},
+  "global_colors": [
+    [
+      "gcid-primary-color",
+      {
+        "color": "#2ea3f2",
+        "active": "yes"
+      }
+    ],
+    [
+      "gcid-secondary-color",
+      {
+        "color": "#2ea3f2",
+        "active": "yes"
+      }
+    ],
+    [
+      "gcid-heading-color",
+      {
+        "color": "#666666",
+        "active": "yes"
+      }
+    ],
+    [
+      "gcid-body-color",
+      {
+        "color": "#666666",
+        "active": "yes"
+      }
+    ]
+  ],
+  "images": [],
+  "thumbnails": []
+}
