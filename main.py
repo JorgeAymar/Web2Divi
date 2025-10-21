@@ -6,6 +6,7 @@ Convierte una página web en un JSON de DIVI Builder pixel perfect
 
 import requests
 from bs4 import BeautifulSoup
+from bs4.element import Tag
 import json
 import re
 from urllib.parse import urljoin, urlparse
@@ -82,18 +83,19 @@ class DiviConverter:
     
     def get_computed_style(self, element) -> Dict:
         """Obtiene el estilo computado de un elemento"""
-        print(f"        DEBUG: get_computed_style - type(element): {type(element)}")
         style = {}
         
-        # Estilo inline
-        if element.get('style'):
-            style.update(self.parse_inline_style(element.get('style')))
-        
-        # Clases
-        classes = element.get('class', [])
-        for cls in classes:
-            if f'.{cls}' in self.styles:
-                style.update(self.styles[f'.{cls}'])
+        # Solo intentar obtener estilos si el elemento es un Tag
+        if isinstance(element, Tag):
+            # Estilo inline
+            if element.get('style'):
+                style.update(self.parse_inline_style(element.get('style')))
+            
+            # Clases
+            classes = element.get('class', [])
+            for cls in classes:
+                if f'.{cls}' in self.styles:
+                    style.update(self.styles[f'.{cls}'])
         
         return style
     
